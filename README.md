@@ -16,7 +16,7 @@
   <br>
   👀 I’m currently interested in theories and techniques in terms of causal inference, multi-task learning as well as LLM
   <br>
-  📫 You can reach me via email (caoyujie@tongji.edu.cn)
+  📫 You can reach me via email (yc547phd@protonmail.com)
   <br>
 
 
